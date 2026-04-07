@@ -13,7 +13,7 @@ description = "YomiToku-Client is a Python library for processing SageMaker Yomi
 readme = "README.md"
 license = "Apache-2.0"
 urls = {Homepage = "https://github.com/MLism-Inc/yomitoku-client", Repository = "https://github.com/MLism-Inc/yomitoku-client", Issues = "https://github.com/MLism-Inc/yomitoku-client/issues"}
-requires-python = ">=3.10,<3.13"
+requires-python = ">=3.10,<3.15"
 keywords = ["yomitoku", "sagemaker", "document-analysis", "format-conversion", "visualization"]
 dependencies = [
     "pandas>=2.1.0",
